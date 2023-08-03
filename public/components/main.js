@@ -1,7 +1,8 @@
 import { psychForm } from "../assets/forms.js";
 
 import Form from "./form.js";
-import Result from "./result.js";
+import Range from "./range.js";
+
 
 const Main = 
 {
@@ -12,18 +13,16 @@ const Main =
 	setup()
 	{
 		const state = Vue.ref(0);
-		const results = Vue.ref({});
 
 		function showForm() {
 			state.value = 1;
 		}
 
-		function submitForm(data) {
-			results.value = data;
+		function submit() {
 			state.value = 2;
 		}
 
-		return { psychForm, state, showForm, results };
+		return { psychForm, state, showForm, submit };
 	},
 
 	template: `
@@ -31,7 +30,7 @@ const Main =
 
 			<div v-if="state == 0">
 
-				<button @click="showForm">
+				<button class="next-button button" @click="showForm">
 
 					Start
 
@@ -39,9 +38,9 @@ const Main =
 
 			</div>
 
-			<Form v-else-if="state == 1" :form="psychForm" :cb="submitForm"/>
+			<Form v-else-if="state == 1" v-bind="psychForm" :submit="submit" />
 
-			<Result v-else :data="results" />
+			<div v-else>Result!</div>
 
 		</div>
 	`
@@ -54,3 +53,4 @@ export default Main;
 Notes...
 
 */
+

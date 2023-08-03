@@ -18,17 +18,15 @@ const Form =
 				props.submit();
 		}
 
-		return { steps, curr, next };
+		return { curr, next };
 	},
 
 	template: `
-		<div>
-
-			<h3>{{ name }}</h3>
+		<div class="form">
 
 			<Step v-bind="steps[curr]" />
 
-			<button @click="next">Next</button>
+			<button class="next-button form-button button" @click="next">Next</button>
 
 		</div>
 	`

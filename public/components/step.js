@@ -14,11 +14,11 @@ const Step =
 	},
 
 	template: `
-		<div>
+		<div class="step">
 
-			<h4>{{ prompt }}</h4>
+			<div class="prompt">{{ prompt }}</div>
 
-			<div v-for="field in fields">
+			<div class="fields" v-for="field in fields">
 
 				<Range :field="field" />
 
@@ -29,3 +29,13 @@ const Step =
 }
 
 export default Step;
+
+/*
+
+Single step of the form, can have multiple fields.
+
+There is only one type of field (range), but could be more.
+
+Were gonna pass in the data object to the field.
+
+*/

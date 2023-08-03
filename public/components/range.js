@@ -10,7 +10,7 @@ const Range =
 	{
 		const value = Vue.ref(50);
 
-		watch(value, (c, p) => {
+		Vue.watch(value, (c, _p) => {
 
 			props.field.value = c;
 
@@ -36,3 +36,5 @@ const Range =
 		</div>
 	`
 }
+
+export default Range

@@ -1,28 +1,23 @@
-const Result = 
+const Result =
 {
-	props: ["data", "algo"],
-
-	components: {
-
-	},
+	props: ["form"],
 
 	setup(props)
 	{
-		const score = 30
-
-		return { score };
+		return { };
 	},
 
 	template: `
 		<div>
 
-			<h1>Score {{ score }}</h1>
+			Result!
 
 		</div>
 	`
-};
+}
 
 export default Result;
+
 
 
 
