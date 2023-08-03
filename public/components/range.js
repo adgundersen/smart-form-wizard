@@ -38,3 +38,9 @@ const Range =
 }
 
 export default Range
+
+/*
+
+Update the results live with the sliding action.
+
+*/

@@ -48,3 +48,18 @@ const Main =
 }
 
 export default Main;
+
+/*
+
+App is split into three parts:
+
+1. Choose a form (simplified to a start button for now).
+
+2. Fill out the form (Form component).
+
+3. See the results (will be separate component in future).
+
+The psychForm (or any form) has the double function of being a template as 
+well as storing the form data itself.
+
+*/

@@ -20,8 +20,11 @@ Other cool stuff
  - Ability to add multiple fields to each step.
  - Scales to different types of forms.
  - You can provide a custom algorithim to process the form data.
- - Hosted on my website.
+ - In fact, you can even have multiple forms.
+ - Hosted on my website (public folder).
 
 Bug Tracker
  - Input range doesn't reset position on next().
  - You need to move input at least once to set a value.
+
+Ok I'm tired now...

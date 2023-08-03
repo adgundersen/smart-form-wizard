@@ -25,3 +25,11 @@ const Step =
 }
 
 export default Step;
+
+/*
+
+Show the prompt.
+
+Render the appropriate fields, obviously only range field for now.
+
+*/

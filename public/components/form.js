@@ -45,3 +45,13 @@ const Form =
 }
 
 export default Form;
+
+/*
+
+Each form consists of multiple steps.
+
+Each step can consist of multiple fields.
+
+Press the next button to go to next step.
+
+*/

@@ -6,7 +6,7 @@ export const psychForm = {
     prompt: "If you make a mistake on this team, it's held against you.",
     fields: [{
       type: "range",
-      value: null,
+      value: null, /* Where we capture the data */
     }],
   },
   {
@@ -43,3 +43,9 @@ export const psychAlgo = (form, res) => {
 
     res.value = Math.floor(vals.reduce((a, b) => a + b) / vals.length);
 }
+
+/*
+
+You can edit the form data here without touching app logic.
+
+*/
