@@ -27,4 +27,7 @@ Bug Tracker
  - Input range doesn't reset position on next().
  - You need to move input at least once to set a value.
 
-Ok I'm tired now...
+I believe this is a very sustainable design/build with little tech debt, 
+making the process of adding new features much easier.
+
+Ok, time to sleep...
