@@ -26,22 +26,20 @@ export const psychForm = {
   
 }
 
+/* Dummy algo for demo purposes, simply takes average of fields. */
+export const psychAlgo = (form, res) => {
 
-  // algo: () => {
+    const vals = [];
 
-  //   const values = [];
+    form.steps.forEach(s => {
 
-  //   steps.forEach(s => {
+      s.fields.forEach(f => {
 
-  //     s.fields.forEach(f => {
+        vals.push(f.value);
 
-  //       values.push(f.value);
+      });
 
-  //     });
+    });
 
-  //   });
-
-  //   const sum = values.reduce((p, c) => p + c, 0);
-
-  //   return sum / values.length;
-  // }
+    res.value = Math.floor(vals.reduce((a, b) => a + b) / vals.length);
+}

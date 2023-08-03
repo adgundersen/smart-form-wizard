@@ -18,24 +18,10 @@ const Step =
 
 			<div class="prompt">{{ prompt }}</div>
 
-			<div class="fields" v-for="field in fields">
-
-				<Range :field="field" />
-
-			</div>
+			<Range v-for="field in fields" :field=field />
 
 		</div>
 	`
 }
 
 export default Step;
-
-/*
-
-Single step of the form, can have multiple fields.
-
-There is only one type of field (range), but could be more.
-
-Were gonna pass in the data object to the field.
-
-*/

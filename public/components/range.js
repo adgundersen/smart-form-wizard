@@ -8,28 +8,28 @@ const Range =
 
 	setup(props)
 	{
-		const value = Vue.ref(50);
+		const ref = Vue.ref(50);
 
-		Vue.watch(value, (c, _p) => {
+		Vue.watch(ref, (c, _p) => {
 
-			props.field.value = c;
+			props.field.value = parseInt(c);
 
 		});
 
-		return { value };
+		return { ref };
 	},
 
 	template: `
-		<div>
+		<div class="range">
 
-			Range Input!
+			<div>{{ ref }}</div>
 
 			<input 
-				v-model="value"
+				v-model="ref"
 				type="range"
-				min="0" 
-				max="100" 
-				value="50" 
+				min="0"
+				max="100"
+				value="50"
 				step="1"
 			>
 

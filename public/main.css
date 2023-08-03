@@ -1,4 +1,9 @@
 @font-face {
+  font-family: "Default";
+  src: url("assets/fonts/SF-Pro-Text-Regular.otf");
+}
+
+@font-face {
   font-family: "Rounded";
   src: url("assets/fonts/SF-Compact-Rounded-Bold.otf");
 }
@@ -7,6 +12,7 @@ html, body {
   margin: 0;
   padding: 0;
   background-color: #EBEBEB;
+  font-family: "Default";
 }
 
 #main {
@@ -18,9 +24,8 @@ html, body {
 }
 
 .form {
-  width: 50vw;
-  height: 50vh;
-  background-color: white;
+  width: 100%;
+  height: 100%;
   position: relative;
 }
 
@@ -30,26 +35,32 @@ html, body {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: lightgray;
 }
 
 .prompt {
   top: 0;
   left: 0;
   position: absolute;
+  padding: 20px;
 }
 
-.fields {
+.range {
+  font-family: "Rounded";
+}
+
+.result {
+  font-size: 60px;
+  font-family: "Rounded";
 }
 
 .button {
   border: none;
   outline: none;
   text-decoration: none;
+  font-family: "Rounded";
 }
 
 .next-button {
-  font-family: "Rounded";
   background-color: #B7B7B7;
   padding: 10px 20px;
   border-radius: 20px;
@@ -61,7 +72,8 @@ html, body {
 }
 
 .form-button {
-  position: absolute;
   bottom: 0;
   right: 0;
+  position: absolute;
+  margin: 20px;
 }
